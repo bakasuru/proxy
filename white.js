@@ -67,7 +67,7 @@ neProksirovatEtiDomeniIIhSubdomeni = [
 //"telegram.org",
 "twitch.tv",
 "userapi.com",//cdn vk.com
-"virustotal.com",
+//"virustotal.com",
 "vk.com",
 "vk-portal.net",//pri otkritii vk.com Proxy SwitchyOmega otobrazhal oshibku seti dlya vk-portal.net
 "yandex.com",//hostvds.com: trebuet vvesti kapchu dlya Yandex.Kartinok
